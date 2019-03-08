@@ -1,7 +1,5 @@
 # EMAGNET!
 
-### Tips & Tricks
-
 In the folder you will store all downloads from pastebin uploads you can search for almost anything, let me provide some examples.
 
 ##### Facebook Leaks
