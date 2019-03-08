@@ -1,6 +1,4 @@
-# Welcome to the EMAGNET wiki!
-
-### Tips & Tricks
+# Welcome to the EMAGNET Tips & Tricks page!
 
 In the folder you will store all downloads from pastebin uploads you can search for almost anything, let me provide some examples.
 
