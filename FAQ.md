@@ -33,7 +33,7 @@
 `source /etc/emagnet.conf;grep -rieo '\(^\|[^0-9]\)\{1\}\([345]\{1\}[0-9]\{3\}\|6011\)\{1\}[-]\?[0-9]\{4\}[-]\?
 [0-9]\{2\}[-]\?[0-9]\{2\}-\?[0-9]\{1,4\}\($\|[^0-9]\)\{1\}' $EMAGNET`
 
-**Q: Emagnet not show what we have grabbed anymore, pastebin asking for re-captcha. What should I do?**
+**Q: Emagnet giving me null as result and just trying again over and over again and pastebin asking for re-captcha. What should I do?**
 
 > A: Open your browser, go to https://pastebin.com and enter the re-captch and then you will be able to continue, if this wont help - Wait for a while or use a VPN to get a new IP. No tool will work in this case unless you know how to bypass the captcha.
          
