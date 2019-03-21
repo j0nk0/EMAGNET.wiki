@@ -4,7 +4,7 @@ A few years ago I started to collect passwords through various websites, mainly 
 
 Then I had to come up with something on my own since I do not want to depend on others and if their page or site going down I don't want to get stuck and miss alot of leaks. 
 
-During the time so more sites similiar to Haveibeenpwned was founded and I understood that from somewhere they collect all the dumps but they were not fast enough even media is faster to report MAJOR dump leaks on the net then these page got the leaked email addresses added to their db.
+During the time more sites similiar to Haveibeenpwned was founded and I understood that from somewhere they collect all the dumps but they were not fast enough even media is faster to report MAJOR dump leaks on the net then these page got the leaked email addresses added to their db.
 
 If you will compare emagnet with their updates, then you will notice emagnet is **much** faster to find leaked passwords.
 
