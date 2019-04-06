@@ -85,7 +85,7 @@ In the folder you will store all downloads from pastebin uploads you can search 
     hiddenemail_ciwilliam@libero.it:hiddenPASS0780
     hiddenemail_dro.chelli@unipr.it:vhiddenPASSina
 
-##### Below i will explain how to search for leaked accounts and get a cleaner output:
+### Get a more user friendly output when searching for accounts:
 
 ##### 1) First of all, search for all files that contains the word _SPOTIFY_ (This is an awesome mix with find + parallel + grep to speed up things since we like when things going fast):
    
