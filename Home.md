@@ -125,5 +125,5 @@ In the folder you will store all downloads from pastebin uploads you can search 
     
  ### VIDEO EXAMPLE OF ABOVE COMMANDS one by one:
  
- ![Screenshot](_video/spotify-leaks.gif)
+ ![Screenshot](https://nr1.nu/previews/spotify-leaks.gif)
 
