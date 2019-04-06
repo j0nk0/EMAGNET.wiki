@@ -87,7 +87,7 @@ In the folder you will store all downloads from pastebin uploads you can search 
 
 ### Get a more user friendly output when searching for accounts:
 
-##### 1) First of all, search for all files that contains the word _SPOTIFY_ (This is an awesome mix with find + parallel + grep to speed up things since we like when things going fast):
+##### 1) First of all, search for all files that contains the word you are looking for, in this example I will search for all _SPOTIFY_ accounts:
    
     find /opt/emagnet/archive/ -type f | parallel -k -j150% -n 1000 -m grep -H -in 'spotify' {}
 
