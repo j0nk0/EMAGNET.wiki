@@ -1,4 +1,4 @@
-## The history about emagnet project
+## The history about Emagnet
 
 A few years ago I started to collect passwords through various websites, mainly it was via https://hacked-emails.com/ that I collected all the passwords via the RSS feed, but suddenly one day in june 2017 (yeah I remember that day) then they didn't updating their rss flow anymore and they also added cloudfare so it become much harder during that time to grab things from this page - it seems (2019-03-08) it still stuck on June 2017 on the rss feed.
 
