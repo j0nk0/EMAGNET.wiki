@@ -8,10 +8,10 @@
       apt update; apt install git -y; git clone https://github.com/wuseman/EMAGNET
       cd EMAGNET;bash emagnet-setup.sh; emagnet -e
 
-      5) All I can say is, have phun! :-) Emagnet has been installed.
+      5) Emagnet has been installed.
 
 
-You can find a video for how to install EMAGNET n Windows 10 [here](https://nr1.nu/emagnet/previews/emagnet-on-windows.gif)
+You can find a video for how to install EMAGNET on Windows 10 [here](https://nr1.nu/emagnet/previews/emagnet-on-windows.gif)
 
 ### GET STARTED ON LINUX
 
@@ -26,3 +26,9 @@ You can find a video for how to install EMAGNET n Windows 10 [here](https://nr1.
 
     git clone https://github.com/wuseman/EMAGNET
     cd EMAGNET;bash ./emagnet-setup.sh;bash emagnet -e
+
+### GET STARTED ON ANDROID:
+
+    APK Comming In Near Future..
+
+ - Emagnet works in TERMUX it has been confirmed but is not supported at the moment, change source code on your own risk I wont give any support for this or answer question about Emagnet on Android _yet_
