@@ -11,7 +11,7 @@
       5) Emagnet has been installed.
 
 
-You can find a video for how to install EMAGNET on Windows 10 [here](https://nr1.nu/emagnet/previews/emagnet-on-windows.gif)
+You can find a video for how to install EMAGNET on Windows 10 [here](https://nr1.nu/emagnet/pictures/emagnet-on-windows.gif)
 
 ### GET STARTED ON LINUX
 
