@@ -24,7 +24,7 @@
 
 **Q: Why did you remove the feature for auto bruteforce leaked mail addresses?**
 
-> A: Cause it was only added as alpha, i will re-add it to emagnet as soon as possible when things has become stable.
+> A: It has been re-added to Emagnet, next up is auto bruter for more protocols. Stay tuned.
 
 **Q: How can I search for visa or mastercards, i wanna know if my card has been leaked?**
 
