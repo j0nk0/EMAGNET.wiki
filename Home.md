@@ -123,7 +123,3 @@ In the folder you will store all downloads from pastebin uploads you can search 
 
     find /opt/emagnet/archive/ -type f | parallel -k -j150% -n 1000 -m grep -H -in 'spotify' {} | grep -rEiEio "\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,6}\b:...*"|grep '\S' | cut -d: -f2,3|awk -F'|' '{print$1}'|cut -d/ -f1|sort -r|less|awk -F, '!seen[$1]++' > leaked-spotify-accounts-20190401_to_20190405.txt 
     
- ### VIDEO EXAMPLE OF ABOVE COMMANDS one by one:
- 
-Example video can be seen on: https://nr1.nu/previews/spotify-leaks.gif
-
