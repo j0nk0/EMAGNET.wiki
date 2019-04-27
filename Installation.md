@@ -18,14 +18,14 @@ You can find a video for how to install EMAGNET on Windows 10 [here](https://nr1
 ##### You can copy and paste below code in your shell 
 
     git clone https://github.com/wuseman/EMAGNET
-    cd EMAGNET;bash ./emagnet-setup.sh;bash emagnet -e
+    cd EMAGNET;bash ./emagnet-setup.sh;bash emagnet -e emanget
 
 ### GET STARTED ON MACOSX
 
 ##### You can copy and paste below code in your shell 
 
     git clone https://github.com/wuseman/EMAGNET
-    cd EMAGNET;bash ./emagnet-setup.sh;bash emagnet -e
+    cd EMAGNET;bash ./emagnet-setup.sh;bash emagnet -e emagnet
 
 ### GET STARTED ON ANDROID:
 
