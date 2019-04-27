@@ -6,7 +6,7 @@
       4) Now update repo and install git, just copy and paste the below lines
 
       apt update; apt install git -y; git clone https://github.com/wuseman/EMAGNET
-      cd EMAGNET;bash emagnet-setup.sh; emagnet -e
+      cd EMAGNET;bash emagnet-setup.sh; emagnet -e emagnet
 
       5) Emagnet has been installed.
 
