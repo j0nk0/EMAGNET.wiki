@@ -17,10 +17,16 @@
 ### Count data from all files we have stored,
 ![Screenshot](https://nr1.nu/emagnet/pictures/this-is-emagnet.gif)
 
+### NEWS!
 
-# OLD VERSION(S) FROM HERE.
-### SOME FEATURES NEVER WAS ADDED TO THE PUBLIC ONE, JUST TRIED FOR FUN
+* Brute force ipv4 addresses has been added after a request, this is a very very powerful ssh bruteforcer that will use parallel to bruteforce, you will portscan over 7000 targets in <60 seconds thanks to GNU/Parallel and you will *only* attack targets that having port 22 open, all this will be done within minutes.
 
+#### Its easy to believe the brute force is very slow if you don't know bash and how it works, but that is not the case. The thing is that it only attacking the target if port 22 is open, take a look at /tmp/.emagnet-portscan then you will see how many targets that actually was scanned and NOT attacked due closed/filtered port. I've never seen a method like this before for bruteforcing so hopefully you will enjoy this one!
+
+![Screenshot](https://nr1.nu//emagnet/previews/emagnet-3.2.gif)
+
+* Search for your visa card or your mastercard in downloaded files, have it been leaked?
+![Screenshot](https://nr1.nu/emagnet/previews/searching-for.png)
 
 ### This is the oldest preview I have from the start 2015
 ![Screenshot](https://nr1.nu/emagnet/pictures/emagnet-e.gif)
