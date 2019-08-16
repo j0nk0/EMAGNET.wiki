@@ -1,3 +1,11 @@
-"I'll will find you, it's just a matter of time"
+### Clone any users all repos from github (REMOVED)
+![Screenshot](https://nr1.nu/emagnet/pictures/emagnet-clone.gif
 
-© _wuseman_ \<wuseman@nr1.nu\> - 2019
+![Screenshot](emagnet-debug.gif)
+![Screenshot](https://nr1.nu/emagnet/pictures/
+![Screenshot](https://nr1.nu/emagnet/pictures/
+![Screenshot](https://nr1.nu/emagnet/pictures/
+![Screenshot](https://nr1.nu/emagnet/pictures/
+![Screenshot](https://nr1.nu/emagnet/pictures/
+![Screenshot](https://nr1.nu/emagnet/pictures/
+![Screenshot](https://nr1.nu/emagnet/pictures/
