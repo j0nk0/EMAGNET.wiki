@@ -1,5 +1,13 @@
 #  All previews ever made, uploaded for fun!
 
+### SPOTIFY Bruter
+Can be found here: https://i.imgur.com/McG1rmV.gifv
+
+#### Removed all email addresses.
+![Screenshot](https://nr1.nu/f/ucdb.png)
+
+
+
 ### If we have been banned
 ![Screenshot](https://nr1.nu/emagnet/previews/emagnet-vpn-3.0.gif)
 
