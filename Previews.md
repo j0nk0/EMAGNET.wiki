@@ -6,7 +6,12 @@ Can be found here: https://i.imgur.com/McG1rmV.gifv
 #### Removed all email addresses.
 ![Screenshot](https://nr1.nu/f/ucdb.png)
 
+### SSH Bruter
+### Have not seen this brute method anywhere else, so hopefully someone will enjoy it.
+![Screenshot](https://nr1.nu/emagnet/previews/emagnet-ssh.gif)
 
+### GMAIL Bruter
+![Screenshot](https://nr1.nu/emagnet/previews/gmail-bruter.gif)
 
 ### If we have been banned
 ![Screenshot](https://nr1.nu/emagnet/previews/emagnet-vpn-3.0.gif)
