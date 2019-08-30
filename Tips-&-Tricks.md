@@ -1,4 +1,85 @@
-# How to get started with brute forcer for spotify:
+### Getting started with emagnet 'spam' - (It's not a spamming feature - Just baptized it that way)
+
+*_Uhm_*, so why is this added to a brute tool?
+
+* If you run a business and want to get your spam out to people fast and easy.
+* If you're an idiot that spreading nigeria letters, you can use this feature for spreading your shit
+* If you just want to get your commercial out to new people
+
+### How to get started: 
+
+* You must install ssmtp before you can use this. 
+
+#### Gentoo
+
+    emerge --ask ssmtp
+
+#### Debian/Ubuntu/Kali/Mint and other apt distros:
+
+    apt install ssmtp
+
+Once installed, edit the values for your setup and copy and paste into a terminal and that's it!
+
+#### Let me show you an example for gmail:
+
+    cat < "EOF" > /etc/ssmtp/ssmtp.conf
+      user="Wuzeman Emagnetzon"
+      mailhub=smtp.gmail.com:587
+      rewriteDomain=gmail.com
+      # hostname=yourlocalhost.yourlocaldomain.tld
+      TLS_CA_FILE=/etc/pki/tls/certs/ca-bundle.crt
+      UseTLS=Yes
+      UseSTARTTLS=Yes
+      AuthUser=your_email@gmail.com
+      AuthPass=<password>
+      AuthMethod=LOGIN
+      FromLineOverride=yes
+    EOF
+    
+Now run emagnet until you have some email addresses:
+
+      ./emagnet -e
+
+And then, just run: 
+
+      ./emagnet -s
+
+You will now see how many email addresses you will send your email to, if you say yes then you going to send your email. So simple! 
+
+           _                      _______                      _
+        _dMMMb._              .adOOOOOOOOOba.              _,dMMMb_
+       dP'  ~YMMb            dOOOOOOOOOOOOOOOb            aMMP~  `Yb
+       V      ~"Mb          dOOOOOOOOOOOOOOOOOb          dM"~      V
+                `Mb.       dOOOOOOOOOOOOOOOOOOOb       ,dM'
+                 `YMb._   |OOOOOOOOOOOOOOOOOOOOO|   _,dMP'
+            __     `YMMM| OP'~"YOOOOOOOOOOOP"~`YO |MMMP'     __
+          ,dMMMb.     ~~' OO     `YOOOOOP'     OO `~~     ,dMMMb.
+       _,dP~  `YMba_      OOb      `OOO'      dOO      _aMMP'  ~Yb._
+                   `YMMMM\`OOOo     OOO     oOOO'/MMMMP'
+           ,aa.     `~YMMb `OOOb._,dOOOb._,dOOO'dMMP~'       ,aa.
+         ,dMYYMba._         `OOOOOOOOOOOOOOOOO'          _,adMYYMb.
+        ,MP'   `YMMba._      OOOOOOOOOOOOOOOOO       _,adMMP'   `YM.
+        MP'        ~YMMMba._ YOOOOPVVVVVYOOOOP  _,adMMMMP~       `YM
+        YMb           ~YMMMM\`OOOOI`````IOOOOO'/MMMMP~           dMP
+         `Mb.           `YMMMb`OOOI,,,,,IOOOO'dMMMP'           ,dM'
+           `'                  `OObNNNNNdOO'                   `'
+                                 `~OOOOO~'
+      
+      =================================================================
+
+                               Targets: 1
+
+      - Do you want to send an email to all targets (yes/NO): yes
+
+      ===============================================================
+      [+] Sending email to patrikgissleholm@gmail.com          [DONE]
+
+      [+] Sending email to patrikgissleholm@gmail.com          [DONE]
+
+      [+] Sending email to patrikgissleholm@gmail.com          [DONE]
+
+
+## How to get started with brute forcer for spotify:
 
 #### On GNU/Linux Gentoo wich is the supported distro for emagnet, just do as following:
 
@@ -23,7 +104,7 @@
 
       bash emagnet --bruteforce spotify
 
-# How to get VPN running with emagnet..
+## How to get VPN running with emagnet..
 
 * Create a folder in /etc/openvpn with your providers name, for example hidemyass:
 
@@ -97,16 +178,16 @@ If you have two providers or even three as I do, just do exactly as above then b
      done
     EOF
  
-### Change permissions so you are allowed to execute your script:
+#### Change permissions so you are allowed to execute your script:
     chmod +x my-bruteforce-tool.sh
 
-### Now run your script by:
+#### Now run your script by:
     ./my-bruteforce-tool.sh
 
-### And at same time in another window start emagnet by.
+#### And at same time in another window start emagnet by.
     
     ./emagnet --emagnet
 
-### Now go spend your time on sensible things, let this setup be up and running for a while and I can guarantee that you have managed to hack some account(s) if there is no problems with your own script. . Now you're a hacker!
+#### Now go spend your time on sensible things, let this setup be up and running for a while and I can guarantee that you have managed to hack some account(s) if there is no problems with your own script. . Now you're a hacker!
 
-#### Before every successful Coder there an even more successful De-coder to understand that code, the easier it is, the better it is. ;)
+##### Before every successful Coder there an even more successful De-coder to understand that code, the easier it is, the better it is. ;)
