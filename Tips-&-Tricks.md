@@ -72,11 +72,15 @@ You will now see how many email addresses you will send your email to, if you sa
       - Do you want to send an email to all targets (yes/NO): yes
 
       ===============================================================
-      [+] Sending email to patrikgissleholm@gmail.com          [DONE]
-
-      [+] Sending email to patrikgissleholm@gmail.com          [DONE]
-
-      [+] Sending email to patrikgissleholm@gmail.com          [DONE]
+      [+] Sending email to email1@gmail.com....................[.ok.]
+      [+] Sending email to email2@gmail.com....................[.ok.]
+      [+] Sending email to email3@gmail.com....................[.ok.]
+      [+] Sending email to email4@gmail.com....................[.ok.]
+      [+] Sending email to email5@gmail.com....................[.ok.]
+      [+] Sending email to email6@gmail.com....................[.ok.]
+      [+] Sending email to email7@gmail.com....................[.ok.]
+      [+] Sending email to email8@gmail.com....................[.ok.]
+      ........... and so on
 
 
 ## How to get started with brute forcer for spotify:
