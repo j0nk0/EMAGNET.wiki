@@ -1,6 +1,6 @@
 # Configurations & Installation
 
-# Install Emagnet on Windows 10
+## Install Emagnet on Windows 10
 
       1) Install Ubuntu or any other distro from Microsoft Store
       2) When installation has been done, hit 'start'
@@ -13,21 +13,21 @@
 ![](https://nr1.nu/emagnet/pictures/emagnet-on-windows.gif)
  _*Notice about video:*_ ---> You don't need run emagnet-setup anymore, just run emagnet as it is and you're ready for hacking mate!
 
-# Get started on Linux;
+## Get started on Linux;
 
 ##### You can copy and paste below code in your shell 
 
     git clone https://github.com/wuseman/EMAGNET
     cd EMAGNET;bash emagnet --emagnet
 
-### GET STARTED ON MACOSX
+## GET STARTED ON MACOSX
 
 ##### You can copy and paste below code in your shell 
 
     git clone https://github.com/wuseman/EMAGNET
     cd EMAGNET;bash emagnet --emagnet
 
-### GET STARTED ON ANDROID:
+## GET STARTED ON ANDROID:
 
 [Video](https://nr1.nu/android-emagnet.gif)
 
@@ -42,7 +42,7 @@
      bash emagnet-termux.sh
 
 
-### Getting started with emagnet 'spam' - (It's not a spamming feature - Just baptized it that way)
+## Getting started with emagnet 'spam' - (It's not a spamming feature - Just baptized it that way)
 
 > Uhm, so why is this added to a brute tool and who is it for then?
 
@@ -127,7 +127,7 @@ You will now see how many email addresses you will send your email to, if you sa
       ........... and so on
 
 
-# How to get started with brute forcer for spotify:
+## How to get started with brute forcer for spotify:
 
 #### On GNU/Linux Gentoo wich is the supported distro for emagnet, just do as following:
 
