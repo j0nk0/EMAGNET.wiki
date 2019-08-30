@@ -67,7 +67,7 @@ You will now see how many email addresses you will send your email to, if you sa
       
       =================================================================
 
-                               Targets: 1
+                               Targets: 8
 
       - Do you want to send an email to all targets (yes/NO): yes
 
