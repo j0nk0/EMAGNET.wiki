@@ -1,6 +1,6 @@
 ### Getting started with emagnet 'spam' - (It's not a spamming feature - Just baptized it that way)
 
-*_Uhm_*, so why is this added to a brute tool?
+> Uhm, so why is this added to a brute tool and who is it for then?
 
 * If you run a business and want to get your spam out to people fast and easy.
 * If you're an idiot that spreading nigeria letters, you can use this feature for spreading your shit
@@ -83,7 +83,7 @@ You will now see how many email addresses you will send your email to, if you sa
       ........... and so on
 
 
-## How to get started with brute forcer for spotify:
+# How to get started with brute forcer for spotify:
 
 #### On GNU/Linux Gentoo wich is the supported distro for emagnet, just do as following:
 
@@ -108,7 +108,7 @@ You will now see how many email addresses you will send your email to, if you sa
 
       bash emagnet --bruteforce spotify
 
-## How to get VPN running with emagnet..
+# How to get VPN running with emagnet..
 
 * Create a folder in /etc/openvpn with your providers name, for example hidemyass:
 
