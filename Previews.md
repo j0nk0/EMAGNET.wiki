@@ -1,5 +1,9 @@
 #  All previews ever made, uploaded for fun!
 
+### Merge all incoming logs into 1 per section in archive, soon you will have a large db, then it will be simple to just import all data into a mysql db for example:
+![Screenshot](https://nr1.nu/emagnet/previews/emagnet-merging.gif)
+
+
 ### SPOTIFY Bruter
 Can be found here: https://i.imgur.com/McG1rmV.gifv
 
