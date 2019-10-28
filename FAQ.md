@@ -16,16 +16,6 @@
     chmod +x emagnet-curl.sh
     bash emagnet-curl.sh 
 
-## Output
-![Screenshot](https://nr1.nu/faq-curl.gif)
-
-## With Tor!
-![Screenshot](https://nr1.nu/tor-failing.gif)
-
-**Q: Why did you remove the feature for auto bruteforce leaked mail addresses?**
-
-> A: It has been re-added to Emagnet, next up is auto bruter for more protocols. Stay tuned.
-
 **Q: How can I search for visa or mastercards, i wanna know if my card has been leaked?**
 
 > A: After you have fetched some uploads, copy and paste below in your shell:
