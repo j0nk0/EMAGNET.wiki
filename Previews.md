@@ -88,3 +88,8 @@ Can be found here: https://i.imgur.com/McG1rmV.gifv
 ![Screenshot](https://nr1.nu/emagnet/previews/MOSHED-2019-4-21-4-31-7.gif)
 ![Screenshot](https://nr1.nu/emagnet/previews/MOSHED-2019-4-21-4-31-33.gif)
 ![Screenshot](https://nr1.nu/emagnet/previews/MOSHED-2019-4-21-4-32-49.gif)
+![Screenshot](https://nr1.nu/emagnet/previews/ezgif-5-1ee5ec07bde3.gif)
+![Screenshot](https://nr1.nu/emagnet/previews/ezgif-5-bc8c4eb45314.gif)
+![Screenshot](https://nr1.nu/emagnet/previews/MOSHED-2019-10-23-4-47-39.gif)
+![Screenshot](https://nr1.nu/emagnet/previews/MOSHED-2019-10-23-4-51-31.gif)
+![Screenshot](https://nr1.nu/emagnet/previews/
