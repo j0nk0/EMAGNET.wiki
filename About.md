@@ -13,6 +13,3 @@ So when the rss did it last update/refresh and when I got no answer from the own
 Emagnet has been created to be able to keep statistics on leaked passwords and mail addresses and was NOT founded for  collect accounts to hack.
 
 Emagnet is 2019-03-08 in top 3 list of best tool online to grab passwords and email addresses leaked on pastebin.com. If there is an email-address with or without a password leaked on pastebin emagnet will grab it with 100% guarantee!
-
-You can find my first real version of emagnet [here](https://raw.githubusercontent.com/wuseman/EMAGNET/master/_old/wuzegethackedmails.sh) if you are interested of how emagnet was founded.
-
